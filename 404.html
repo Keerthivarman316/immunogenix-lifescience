@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found | Immunogenix Lifescience</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#0a3a5a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid; place-items: center; padding: 24px;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      color: #0b2236; text-align: center;
+      background:
+        radial-gradient(60% 50% at 85% 10%, rgb(23 132 184 / .16), transparent 70%),
+        radial-gradient(50% 45% at 10% 95%, rgb(116 192 67 / .18), transparent 70%),
+        #f3f8fc;
+    }
+    main { max-width: 520px; }
+    .mark { width: 96px; height: 96px; margin: 0 auto 24px; display: block; }
+    .code {
+      font-family: 'Outfit', system-ui, sans-serif; font-weight: 800; font-size: clamp(72px, 18vw, 120px);
+      line-height: 1; margin: 0; letter-spacing: -.03em;
+      background: linear-gradient(100deg, #0e6596 0%, #0f93a3 45%, #5fb534 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    h1 { font-family: 'Outfit', system-ui, sans-serif; font-weight: 600; font-size: clamp(22px, 5vw, 28px); margin: 12px 0 8px; }
+    p { color: #627689; line-height: 1.6; margin: 0 0 28px; }
+    a.btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; border-radius: 999px;
+      background: linear-gradient(120deg, #0b5583 0%, #0f8fa3 100%); color: #fff; text-decoration: none;
+      font-weight: 600; box-shadow: 0 14px 34px -14px rgb(10 58 90 / .45); transition: transform .2s;
+    }
+    a.btn:hover { transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+      <defs>
+        <linearGradient id="b" x1="32" y1="12" x2="32" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1784b8" /><stop offset="1" stop-color="#0a3a5a" /></linearGradient>
+        <linearGradient id="g" x1="12" y1="18" x2="46" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9ad35f" /><stop offset="1" stop-color="#3f9a3a" /></linearGradient>
+        <linearGradient id="r" x1="8" y1="0" x2="56" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#74c043" /><stop offset=".55" stop-color="#0f93a3" /><stop offset="1" stop-color="#0e6596" /></linearGradient>
+      </defs>
+      <path d="M21.86 49.75A24 24 0 1 1 42.14 49.75" fill="none" stroke="url(#r)" stroke-width="3" stroke-linecap="round" />
+      <path d="M32 31 20 17M32 31 44 17M32 31v22" fill="none" stroke="url(#b)" stroke-width="6.5" stroke-linecap="round" />
+      <path d="M21.1 29.4 14.5 21.7M42.9 29.4 49.5 21.7" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" />
+      <circle cx="32" cy="19.5" r="3.2" fill="url(#g)" />
+      <path d="M25 52c-.5-9.5 6.5-16 18-17.5-.6 10.5-7.8 17-18 17.5Z" fill="url(#g)" />
+    </svg>
+    <p class="code">404</p>
+    <h1>This page doesn't exist</h1>
+    <p>The link may be old or mistyped. Everything about Immunogenix Lifescience and our products is on the home page.</p>
+    <a class="btn" id="home" href="/">Go to the home page &rarr;</a>
+  </main>
+  <script>
+    // On a GitHub Pages project address (name.github.io/repo/), home is /repo/, not /.
+    if (location.hostname.endsWith('github.io')) {
+      var seg = location.pathname.split('/')[1];
+      if (seg) document.getElementById('home').href = '/' + seg + '/';
+    }
+  </script>
+</body>
+</html>

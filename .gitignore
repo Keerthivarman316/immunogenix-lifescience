@@ -1,0 +1,16 @@
+# Only the website itself is published. Everything else in this folder
+# (marketing plan, presentation, label drafts, notes) stays private.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/404.html
+!/robots.txt
+!/sitemap.xml
+!/CNAME
+!/css/
+!/js/
+!/assets/
+assets/images/products/.gitkeep
+# Not used on any page: a scan of the founder's business card
+assets/images/business-card.jpeg
